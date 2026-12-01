@@ -1,4 +1,4 @@
-import random  # ← サイコロを振る機能を持ってくる(正確には「読み込む」)
+import random  
 
 hands = ["グー", "チョキ", "パー"]
 
@@ -7,10 +7,10 @@ while True:
 
     if my not in ["0", "1", "2"]:
         print("0, 1, 2 のどれかで入力してください")
-        continue  # ← 下に進まず、while の最初に戻る
+        continue  
 
-    you = hands[int(my)]          # あなたの手
-    cpu = random.choice(hands)    # CPUの手(ランダム)
+    you = hands[int(my)]         
+    cpu = random.choice(hands)    
 
     print(f"あなた: {you} / CPU: {cpu}")
 
